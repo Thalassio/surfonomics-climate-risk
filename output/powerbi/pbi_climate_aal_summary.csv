@@ -1,0 +1,4 @@
+scenario,avg_surfable_days,expected_rev_k,total_weather_aal_k,climate_aal_k,rev_var95_k,rev_tvar95_k,rev_drop_pct
+Baseline (Historical),176.5,5047.9,2943.8,0,4765.5,4695.3,0
+SSP2-4.5 (2050 Moderate),160.7,4846.4,3145.3,201.5,4577.9,4512.4,-3.99
+SSP5-8.5 (2050 Severe),145,4644.5,3347.3,403.5,4388.9,4330.2,-7.99

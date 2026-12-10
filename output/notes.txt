@@ -1,0 +1,1 @@
+Exceedance Probability (EP) Curve (04_parametric_ep_curve.png): è la curva standard usata dai riassicuratori per leggere a colpo d'occhio la probabilità che l'assicurazione debba pagare almeno una certa cifra in un anno.
